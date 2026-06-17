@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #5F5F5E;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+/* Ensure app content sits above the watermark */
+#root { position: relative; z-index: 1; }
+
+/* Bigger, responsive  watermark */
+.app-watermark {
+  position: fixed;
+  left: clamp(0px, 1.5vw, 24px);
+  /* Nudge slightly below viewport so it doesn't crowd buttons */
+  bottom: clamp(-24px, -3vh, 0px);
+
+  /* ~2x the previous size; scales with viewport */
+  width: clamp(320px, 42vw, 900px);
+  aspect-ratio: 4 / 3;                  /* tweak if your image ratio differs */
+
+  background-image: url('/jl-watermark.png');
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left bottom;
+
+  opacity: 0.08;                         /* subtle, watermarky */
+  pointer-events: none;                  /* never blocks clicks */
+  z-index: 0;                            /* always behind UI */
+  user-select: none;
+}
+/* force any watermark-like overlay to ignore clicks */
+.watermark,
+.wm-overlay,
+.bg-overlay {
+  pointer-events: none !important;
+  z-index: -1 !important;
+}
+
+/* Mobile: a bit smaller and pushed down a touch more */
+@media (max-width: 640px) {
+  .app-watermark {
+    width: 68vw;
+    bottom: -4vh;
+  }
+}
+
+/* Large screens: allow it to be big but bounded */
+@media (min-width: 1024px) {
+  .app-watermark {
+    width: min(50vw, 900px);
+  }
+}
+
+/* Optional: dark-mode make it a touch lighter */
+@media (prefers-color-scheme: dark) {
+  .app-watermark { opacity: 0.06; }
+}

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npm install)",
+      "Bash(pkill:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(npm run dev:*)",
+      "Bash(findstr:*)",
+      "Bash(tasklist)",
+      "Bash(\"taskkill\" \"/F\" \"/IM\" \"node.exe\")",
+      "Bash(cmd //c:*)",
+      "Bash(dir)",
+      "Bash(dir:*)",
+      "Bash(npm run build:*)",
+      "Bash(copy \"frontend\\staticwebapp.config.json\" \"frontend\\dist\\staticwebapp.config.json\")",
+      "Bash(git ls-tree:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

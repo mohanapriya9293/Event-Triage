@@ -1,0 +1,1896 @@
+{
+  "submissions": [
+    {
+      "id": "mf3nu2ubg1mi5wku1b",
+      "timestamp": "2025-09-03T07:32:58.211Z",
+      "reasons": [
+        "meet_csm"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [
+        "licensing"
+      ],
+      "workflows_areas": [],
+      "invited_pods": [
+        "Pod 5: Customer Success"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "meet_csm"
+          ],
+          "csm_topics": [
+            "licensing"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 5: Customer Success"
+          ],
+          "meta": {
+            "csmTopics": [
+              "licensing"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mf3ny7ky870hm4vwhaj",
+      "timestamp": "2025-09-03T07:36:10.978Z",
+      "reasons": [
+        "face_to_face"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "invited_pods": [],
+      "message": "Great, good to see you! Please feel free to network and get to know our teams and other customers. You'll find your Customer Success Managers in Pod 5.",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "face_to_face"
+          ]
+        },
+        "result": {
+          "pods": [],
+          "message": "Great, good to see you! Please feel free to network and get to know our teams and other customers. You'll find your Customer Success Managers in Pod 5."
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mf3nyegrlxuu4dpbefm",
+      "timestamp": "2025-09-03T07:36:19.899Z",
+      "reasons": [
+        "meet_csm"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [
+        "licensing"
+      ],
+      "workflows_areas": [],
+      "invited_pods": [
+        "Pod 5: Customer Success"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "meet_csm"
+          ],
+          "csm_topics": [
+            "licensing"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 5: Customer Success"
+          ],
+          "meta": {
+            "csmTopics": [
+              "licensing"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mf3nyjffzlha8whg5ba",
+      "timestamp": "2025-09-03T07:36:26.331Z",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "invited_pods": [
+        "Pod 1: Workflows"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 1: Workflows"
+          ]
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mf3nypa54ejxnt2bdm9",
+      "timestamp": "2025-09-03T07:36:33.917Z",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "contracts"
+      ],
+      "invited_pods": [
+        "Pod 1: Workflows"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "contracts"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 1: Workflows"
+          ],
+          "meta": {
+            "workflowsAreas": [
+              "contracts"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mf3ocnuv28n1nqx8y8v",
+      "timestamp": "2025-09-03T07:47:25.255Z",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "quotations",
+        "contracts",
+        "job_management",
+        "scheduling"
+      ],
+      "invited_pods": [
+        "Pod 1: Workflows"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "quotations",
+            "contracts",
+            "job_management",
+            "scheduling"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 1: Workflows"
+          ],
+          "meta": {
+            "workflowsAreas": [
+              "quotations",
+              "contracts",
+              "job_management",
+              "scheduling"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mf40gd3c07scydgza2dn",
+      "timestamp": "2025-09-03T13:26:13.320Z",
+      "reasons": [
+        "discover_new_products"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "invited_pods": [
+        "Pod 4: Marketplace"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discover_new_products"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 4: Marketplace"
+          ]
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mf56ivoe23zd2pzybdb",
+      "timestamp": "2025-09-04T09:03:54.590Z",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "contracts"
+      ],
+      "invited_pods": [
+        "Pod 1: Workflows"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "contracts"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 1: Workflows"
+          ],
+          "meta": {
+            "workflowsAreas": [
+              "contracts"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mf5i36uhuyedba9vvnq",
+      "timestamp": "2025-09-04T14:27:37.961Z",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "contracts"
+      ],
+      "invited_pods": [
+        "Pod 1: Workflows"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "contracts"
+          ]
+        },
+        "result": {
+          "pods": [
+            "Pod 1: Workflows"
+          ],
+          "meta": {
+            "workflowsAreas": [
+              "contracts"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0"
+      }
+    },
+    {
+      "id": "mffbrocjtssj4jqjok",
+      "timestamp": "2025-09-11T11:28:24.835Z",
+      "reasons": [
+        "discuss_issue",
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "quotes"
+      ],
+      "invited_booths": [
+        "Booth 1: The Work Winning & Customer Management"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_issue",
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "quotes"
+          ]
+        },
+        "result": {
+          "booths": [
+            "Booth 1: The Work Winning & Customer Management"
+          ],
+          "meta": {
+            "workflowsAreas": [
+              "quotes"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mffbu02zm4akf385nc",
+      "timestamp": "2025-09-11T11:30:13.355Z",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "invited_booths": [
+        "Booth 1: The Work Winning & Customer Management"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ]
+        },
+        "result": {
+          "booths": [
+            "Booth 1: The Work Winning & Customer Management"
+          ]
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mffbuh22whjd2upp0fl",
+      "timestamp": "2025-09-11T11:30:35.354Z",
+      "reasons": [
+        "meet_csm"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [
+        "roadmap"
+      ],
+      "workflows_areas": [],
+      "invited_booths": [
+        "Booth 5: The Joblogic Knowledge & Support Bar"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "meet_csm"
+          ],
+          "csm_topics": [
+            "roadmap"
+          ]
+        },
+        "result": {
+          "booths": [
+            "Booth 5: The Joblogic Knowledge & Support Bar"
+          ],
+          "meta": {
+            "csmTopics": [
+              "roadmap"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mffco7qtl99q036964",
+      "timestamp": "2025-09-11T11:53:42.965Z",
+      "reasons": [],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "invited_booths": [
+        "Booth 2: The Field Operations & Scheduling"
+      ],
+      "message": "Based on your business profile and focus on field operations, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [],
+          "role": "business_owner",
+          "business_growth": "5_10_years",
+          "workforce_size": "2_5",
+          "mobile_adoption": "no",
+          "efficiency_measurement": [
+            "job_completion_times",
+            "customer_satisfaction"
+          ],
+          "growth_ambition": "improve_profitability",
+          "operational_focus": "field_operations",
+          "invoicing_integration": "no",
+          "decision_making": "operational_efficiency"
+        },
+        "result": {
+          "booths": [
+            "Booth 2: The Field Operations & Scheduling"
+          ],
+          "message": "Based on your business profile and focus on field operations, we recommend visiting the following booth:",
+          "meta": {
+            "businessOwnerProfile": {
+              "businessGrowth": "5_10_years",
+              "workforceSize": "2_5",
+              "mobileAdoption": "no",
+              "efficiencyMeasurement": [
+                "job_completion_times",
+                "customer_satisfaction"
+              ],
+              "growthAmbition": "improve_profitability",
+              "operationalFocus": "field_operations",
+              "invoicingIntegration": "no",
+              "decisionMaking": "operational_efficiency"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mflb4wygti121anv67j",
+      "timestamp": "2025-09-15T15:57:19.960Z",
+      "role": "finance",
+      "reasons": [
+        "face_to_face"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 6: The Systems Integration & AI Innovation Zone"
+      ],
+      "message": "Based on your finance management goals and focus on integrate accounts, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "face_to_face"
+          ],
+          "role": "finance",
+          "finance_motivation": [
+            "integrate_accounts"
+          ],
+          "invoices_per_month": "50_200",
+          "dso_days": "20_30",
+          "accounting_system": "xero",
+          "integration_status": "not_integrated",
+          "approval_flow": "ad_hoc"
+        },
+        "result": {
+          "booths": [
+            "Booth 6: The Systems Integration & AI Innovation Zone"
+          ],
+          "message": "Based on your finance management goals and focus on integrate accounts, we recommend visiting the following booth:",
+          "meta": {
+            "financeManagerProfile": {
+              "motivation": [
+                "integrate_accounts"
+              ],
+              "invoicesPerMonth": "50_200",
+              "dsoDays": "20_30",
+              "accountingSystem": "xero",
+              "integrationStatus": "not_integrated",
+              "approvalFlow": "ad_hoc"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfld0oxlxqdudlkr4y",
+      "timestamp": "2025-09-15T16:50:02.169Z",
+      "role": "other",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 3: The Compliance, Reporting & Insights"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "role": "other",
+          "efficiency_areas": [
+            "compliance"
+          ]
+        },
+        "result": {
+          "booths": [
+            "Booth 3: The Compliance, Reporting & Insights"
+          ],
+          "meta": {
+            "efficiencyAreas": [
+              "compliance"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfld2xgxekjzml4qajg",
+      "timestamp": "2025-09-15T16:51:46.545Z",
+      "role": "other",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 5: The Joblogic Knowledge & Support Bar"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "role": "other",
+          "efficiency_areas": [
+            "quoting",
+            "compliance"
+          ]
+        },
+        "result": {
+          "booths": [
+            "Booth 5: The Joblogic Knowledge & Support Bar"
+          ],
+          "meta": {
+            "efficiencyAreas": [
+              "quoting",
+              "compliance"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfld5hqpw4b1w31ikiq",
+      "timestamp": "2025-09-15T16:53:46.129Z",
+      "role": "other",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 3: The Compliance, Reporting & Insights"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "role": "other",
+          "efficiency_areas": [
+            "compliance"
+          ]
+        },
+        "result": {
+          "booths": [
+            "Booth 3: The Compliance, Reporting & Insights"
+          ],
+          "meta": {
+            "efficiencyAreas": [
+              "compliance"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfld5kjkucrazchn4n9",
+      "timestamp": "2025-09-15T16:53:49.760Z",
+      "role": "other",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 5: The Joblogic Knowledge & Support Bar"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "role": "other",
+          "efficiency_areas": [
+            "compliance",
+            "engineer_workflows",
+            "service_delivery",
+            "contracts"
+          ]
+        },
+        "result": {
+          "booths": [
+            "Booth 5: The Joblogic Knowledge & Support Bar"
+          ],
+          "meta": {
+            "efficiencyAreas": [
+              "compliance",
+              "engineer_workflows",
+              "service_delivery",
+              "contracts"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfldu9ngo501d1kot",
+      "timestamp": "2025-09-15T17:13:02.044Z",
+      "role": "business_owner",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "2_5",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "winning_work",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "roi_cost_savings",
+      "invited_booths": [
+        "Booth 1: The Work Winning & Customer Management"
+      ],
+      "message": "Based on your business profile and focus on winning work, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "role": "business_owner",
+          "efficiency_areas": [
+            "quoting"
+          ],
+          "workforce_size": "2_5",
+          "operational_focus": "winning_work",
+          "decision_making": "roi_cost_savings"
+        },
+        "result": {
+          "booths": [
+            "Booth 1: The Work Winning & Customer Management"
+          ],
+          "message": "Based on your business profile and focus on winning work, we recommend visiting the following booth:",
+          "meta": {
+            "businessOwnerProfile": {
+              "workforceSize": "2_5",
+              "operationalFocus": "winning_work",
+              "decisionMaking": "roi_cost_savings"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfm7pcn44gzezq8dutd",
+      "timestamp": "2025-09-16T07:09:01.121Z",
+      "role": "other",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "scheduling"
+      ],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 2: The Field Operations & Scheduling"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "scheduling"
+          ],
+          "scheduling_focus_areas": [
+            "mobile_usage"
+          ],
+          "role": "other"
+        },
+        "result": {
+          "booths": [
+            "Booth 2: The Field Operations & Scheduling"
+          ],
+          "meta": {
+            "workflowsAreas": [
+              "scheduling"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfm8hs0gsh9f5io048s",
+      "timestamp": "2025-09-16T07:31:07.408Z",
+      "role": "other",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 5: The Joblogic Knowledge & Support Bar"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "quoting"
+          ],
+          "quoting_focus_areas": [
+            "speed_producing"
+          ],
+          "role": "other"
+        },
+        "result": {
+          "booths": [
+            "Booth 5: The Joblogic Knowledge & Support Bar"
+          ],
+          "meta": {
+            "efficiencyAreas": [
+              "quoting"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfm98ketfatcoqtpjnc",
+      "timestamp": "2025-09-16T07:51:57.269Z",
+      "role": "other",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 3: The Compliance, Reporting & Insights"
+      ],
+      "message": "",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "compliance"
+          ],
+          "compliance_focus_areas": [
+            "safety_certificates"
+          ],
+          "role": "other"
+        },
+        "result": {
+          "booths": [
+            "Booth 3: The Compliance, Reporting & Insights"
+          ],
+          "meta": {
+            "efficiencyAreas": [
+              "compliance"
+            ]
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfm9bkf5k6hik40dyon",
+      "timestamp": "2025-09-16T07:54:17.249Z",
+      "role": "contracts",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        "Booth 6: The Systems Integration & AI Innovation Zone"
+      ],
+      "message": "Based on your contract management needs and focus on automation, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "compliance"
+          ],
+          "compliance_focus_areas": [
+            "audit_reporting"
+          ],
+          "role": "contracts",
+          "contracts_motivation": "discuss_challenges",
+          "contract_volume": "51_200",
+          "renewals_process": "partially_structured",
+          "compliance_challenges": "yes",
+          "reporting_methods": "basic_reports",
+          "biggest_need": "automation"
+        },
+        "result": {
+          "booths": [
+            "Booth 6: The Systems Integration & AI Innovation Zone"
+          ],
+          "message": "Based on your contract management needs and focus on automation, we recommend visiting the following booth:",
+          "meta": {
+            "contractsManagerProfile": {
+              "motivation": "discuss_challenges",
+              "contractVolume": "51_200",
+              "renewalsProcess": "partially_structured",
+              "complianceChallenges": "yes",
+              "reportingMethods": "basic_reports",
+              "biggestNeed": "automation"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfmbgbaxyh4xmf3y0a",
+      "timestamp": "2025-09-16T08:53:57.945Z",
+      "role": "ops",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "ppm",
+        "scheduling"
+      ],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        }
+      ],
+      "message": "Based on your operations profile and focus on winning work, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "ppm",
+            "scheduling"
+          ],
+          "scheduling_focus_areas": [
+            "mobile_usage",
+            "ai_scheduling"
+          ],
+          "role": "ops",
+          "ops_jobs_tool": "joblogic",
+          "ops_bottleneck": "communication_gaps",
+          "ops_scheduling": "basic_tools",
+          "ops_kpis": "not_confident",
+          "biz_age": "1_5_years",
+          "ops_engineer_count": "6_10",
+          "ops_mobile_all": "yes",
+          "ops_focus": "winning_work"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            }
+          ],
+          "primaryBooth": 1,
+          "message": "Based on your operations profile and focus on winning work, we recommend visiting the following booth:",
+          "meta": {
+            "operationsManagerProfile": {
+              "jobsTrackingTool": "joblogic",
+              "bottleneck": "communication_gaps",
+              "schedulingMethod": "basic_tools",
+              "kpiConfidence": "not_confident",
+              "businessAge": "1_5_years",
+              "engineerCount": "6_10",
+              "mobileAdoption": "yes",
+              "improvementFocus": "winning_work"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfmc2de872yfqfmle5h",
+      "timestamp": "2025-09-16T09:11:07.088Z",
+      "role": "business_owner",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "5_10_years",
+      "workforce_size": "2_5",
+      "mobile_adoption": "yes",
+      "mobile_management_details": "",
+      "efficiency_measurement": [
+        "job_completion_times"
+      ],
+      "growth_ambition": "",
+      "operational_focus": "winning_work",
+      "invoicing_integration": "yes",
+      "accounts_package_name": "",
+      "decision_making": "operational_efficiency",
+      "invited_booths": [
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        }
+      ],
+      "message": "Based on your business profile and focus on winning work, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "quoting",
+            "contracts"
+          ],
+          "role": "business_owner",
+          "business_growth": "5_10_years",
+          "workforce_size": "2_5",
+          "mobile_adoption": "yes",
+          "efficiency_measurement": [
+            "job_completion_times"
+          ],
+          "operational_focus": "winning_work",
+          "invoicing_integration": "yes",
+          "decision_making": "operational_efficiency"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            }
+          ],
+          "primaryBooth": 1,
+          "message": "Based on your business profile and focus on winning work, we recommend visiting the following booth:",
+          "meta": {
+            "businessOwnerProfile": {
+              "businessGrowth": "5_10_years",
+              "workforceSize": "2_5",
+              "mobileAdoption": "yes",
+              "efficiencyMeasurement": [
+                "job_completion_times"
+              ],
+              "operationalFocus": "winning_work",
+              "invoicingIntegration": "yes",
+              "decisionMaking": "operational_efficiency"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfmc6tugb1woqoismnb",
+      "timestamp": "2025-09-16T09:14:35.032Z",
+      "role": "business_owner",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "5_10_years",
+      "workforce_size": "2_5",
+      "mobile_adoption": "yes",
+      "mobile_management_details": "",
+      "efficiency_measurement": [
+        "job_completion_times"
+      ],
+      "growth_ambition": "",
+      "operational_focus": "winning_work",
+      "invoicing_integration": "yes",
+      "accounts_package_name": "",
+      "decision_making": "operational_efficiency",
+      "invited_booths": [
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        }
+      ],
+      "message": "Based on your business profile and focus on winning work, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "quoting",
+            "contracts"
+          ],
+          "role": "business_owner",
+          "business_growth": "5_10_years",
+          "workforce_size": "2_5",
+          "mobile_adoption": "yes",
+          "efficiency_measurement": [
+            "job_completion_times"
+          ],
+          "operational_focus": "winning_work",
+          "invoicing_integration": "yes",
+          "decision_making": "operational_efficiency"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            }
+          ],
+          "primaryBooth": 1,
+          "message": "Based on your business profile and focus on winning work, we recommend visiting the following booth:",
+          "meta": {
+            "businessOwnerProfile": {
+              "businessGrowth": "5_10_years",
+              "workforceSize": "2_5",
+              "mobileAdoption": "yes",
+              "efficiencyMeasurement": [
+                "job_completion_times"
+              ],
+              "operationalFocus": "winning_work",
+              "invoicingIntegration": "yes",
+              "decisionMaking": "operational_efficiency"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfmc9gsqu77njixa6ld",
+      "timestamp": "2025-09-16T09:16:38.090Z",
+      "role": "ops",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "ppm",
+        "quotes",
+        "scheduling"
+      ],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        {
+          "id": 2,
+          "name": "Booth 2: The Field Operations & Scheduling"
+        }
+      ],
+      "message": "Based on your operations profile and focus on field ops, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "ppm",
+            "quotes",
+            "scheduling"
+          ],
+          "scheduling_focus_areas": [
+            "ai_scheduling",
+            "mobile_usage"
+          ],
+          "quoting_focus_areas": [
+            "speed_producing",
+            "standardising_templates"
+          ],
+          "role": "ops",
+          "ops_jobs_tool": "joblogic",
+          "ops_bottleneck": "scheduling_capacity",
+          "ops_scheduling": "basic_tools",
+          "ops_kpis": "somewhat_confident",
+          "biz_age": "5_10_years",
+          "ops_engineer_count": "11_25",
+          "ops_mobile_all": "yes",
+          "ops_focus": "field_ops"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 2,
+              "name": "Booth 2: The Field Operations & Scheduling"
+            }
+          ],
+          "primaryBooth": 2,
+          "message": "Based on your operations profile and focus on field ops, we recommend visiting the following booth:",
+          "meta": {
+            "operationsManagerProfile": {
+              "jobsTrackingTool": "joblogic",
+              "bottleneck": "scheduling_capacity",
+              "schedulingMethod": "basic_tools",
+              "kpiConfidence": "somewhat_confident",
+              "businessAge": "5_10_years",
+              "engineerCount": "11_25",
+              "mobileAdoption": "yes",
+              "improvementFocus": "field_ops"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfmcashlvif2i7lstm",
+      "timestamp": "2025-09-16T09:17:39.897Z",
+      "role": "ops",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        }
+      ],
+      "message": "Based on your operations profile and focus on winning work, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "quoting",
+            "contracts",
+            "service_delivery",
+            "engineer_workflows",
+            "compliance"
+          ],
+          "quoting_focus_areas": [
+            "speed_producing",
+            "standardising_templates"
+          ],
+          "compliance_focus_areas": [
+            "asset_management",
+            "ppm_compliance"
+          ],
+          "role": "ops",
+          "ops_jobs_tool": "joblogic",
+          "ops_bottleneck": "communication_gaps",
+          "ops_scheduling": "automated_system",
+          "ops_kpis": "somewhat_confident",
+          "biz_age": "5_10_years",
+          "ops_engineer_count": "6_10",
+          "ops_mobile_all": "yes",
+          "ops_focus": "winning_work"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            }
+          ],
+          "primaryBooth": 1,
+          "message": "Based on your operations profile and focus on winning work, we recommend visiting the following booth:",
+          "meta": {
+            "operationsManagerProfile": {
+              "jobsTrackingTool": "joblogic",
+              "bottleneck": "communication_gaps",
+              "schedulingMethod": "automated_system",
+              "kpiConfidence": "somewhat_confident",
+              "businessAge": "5_10_years",
+              "engineerCount": "6_10",
+              "mobileAdoption": "yes",
+              "improvementFocus": "winning_work"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfmcbdif11g9zeva5o3f",
+      "timestamp": "2025-09-16T09:18:07.143Z",
+      "role": "ops",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        }
+      ],
+      "message": "Based on your operations profile and focus on winning work, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "quoting",
+            "contracts",
+            "service_delivery",
+            "engineer_workflows",
+            "compliance",
+            "finance",
+            "reporting_measuring"
+          ],
+          "quoting_focus_areas": [
+            "speed_producing",
+            "standardising_templates"
+          ],
+          "compliance_focus_areas": [
+            "asset_management",
+            "ppm_compliance"
+          ],
+          "role": "ops",
+          "ops_jobs_tool": "joblogic",
+          "ops_bottleneck": "communication_gaps",
+          "ops_scheduling": "automated_system",
+          "ops_kpis": "somewhat_confident",
+          "biz_age": "5_10_years",
+          "ops_engineer_count": "6_10",
+          "ops_mobile_all": "yes",
+          "ops_focus": "winning_work"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            }
+          ],
+          "primaryBooth": 1,
+          "message": "Based on your operations profile and focus on winning work, we recommend visiting the following booth:",
+          "meta": {
+            "operationsManagerProfile": {
+              "jobsTrackingTool": "joblogic",
+              "bottleneck": "communication_gaps",
+              "schedulingMethod": "automated_system",
+              "kpiConfidence": "somewhat_confident",
+              "businessAge": "5_10_years",
+              "engineerCount": "6_10",
+              "mobileAdoption": "yes",
+              "improvementFocus": "winning_work"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfmcdvbz5eo0i1hp94",
+      "timestamp": "2025-09-16T09:20:03.551Z",
+      "role": "contracts",
+      "reasons": [
+        "discuss_issue"
+      ],
+      "issue_area": "quotes",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        {
+          "id": 6,
+          "name": "Booth 6: The Systems Integration & AI Innovation Zone"
+        }
+      ],
+      "message": "Based on your contract management needs and focus on automation, we recommend visiting the following booth:",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_issue"
+          ],
+          "issue_area": "quotes",
+          "quoting_focus_areas": [
+            "standardising_templates",
+            "integration_crm"
+          ],
+          "role": "contracts",
+          "contracts_motivation": "compliance_support",
+          "contract_volume": "201_500",
+          "renewals_process": "partially_structured",
+          "compliance_challenges": "no",
+          "reporting_methods": "integrated_dashboards",
+          "biggest_need": "automation"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 6,
+              "name": "Booth 6: The Systems Integration & AI Innovation Zone"
+            }
+          ],
+          "primaryBooth": 6,
+          "message": "Based on your contract management needs and focus on automation, we recommend visiting the following booth:",
+          "meta": {
+            "contractsManagerProfile": {
+              "motivation": "compliance_support",
+              "contractVolume": "201_500",
+              "renewalsProcess": "partially_structured",
+              "complianceChallenges": "no",
+              "reportingMethods": "integrated_dashboards",
+              "biggestNeed": "automation"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    },
+    {
+      "id": "mfmcz7f8j61o6xuh79",
+      "timestamp": "2025-09-16T09:36:38.996Z",
+      "role": "business_owner",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "5_10_years",
+      "workforce_size": "2_5",
+      "mobile_adoption": "yes",
+      "mobile_management_details": "",
+      "efficiency_measurement": [
+        "job_completion_times"
+      ],
+      "growth_ambition": "",
+      "operational_focus": "winning_work",
+      "invoicing_integration": "yes",
+      "accounts_package_name": "",
+      "decision_making": "operational_efficiency",
+      "invited_booths": [
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        },
+        {
+          "id": 5,
+          "name": "Booth 5: The Joblogic Knowledge & Support Bar"
+        }
+      ],
+      "message": "Based on your business profile and selected interests, we recommend visiting the following booths:",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "quoting",
+            "contracts"
+          ],
+          "role": "business_owner",
+          "business_growth": "5_10_years",
+          "workforce_size": "2_5",
+          "mobile_adoption": "yes",
+          "efficiency_measurement": [
+            "job_completion_times"
+          ],
+          "operational_focus": "winning_work",
+          "invoicing_integration": "yes",
+          "decision_making": "operational_efficiency"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            },
+            {
+              "id": 5,
+              "name": "Booth 5: The Joblogic Knowledge & Support Bar"
+            }
+          ],
+          "primaryBooth": 1,
+          "message": "Based on your business profile and selected interests, we recommend visiting the following booths:",
+          "meta": {
+            "efficiencyAreas": [
+              "quoting",
+              "contracts"
+            ],
+            "businessOwnerProfile": {
+              "businessGrowth": "5_10_years",
+              "workforceSize": "2_5",
+              "mobileAdoption": "yes",
+              "efficiencyMeasurement": [
+                "job_completion_times"
+              ],
+              "operationalFocus": "winning_work",
+              "invoicingIntegration": "yes",
+              "decisionMaking": "operational_efficiency"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfmd7ag9ocnc82iecdl",
+      "timestamp": "2025-09-16T09:42:56.169Z",
+      "role": "business_owner",
+      "reasons": [
+        "discuss_efficiency_gains"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [],
+      "business_growth": "5_10_years",
+      "workforce_size": "2_5",
+      "mobile_adoption": "yes",
+      "mobile_management_details": "",
+      "efficiency_measurement": [
+        "job_completion_times"
+      ],
+      "growth_ambition": "",
+      "operational_focus": "winning_work",
+      "invoicing_integration": "yes",
+      "accounts_package_name": "",
+      "decision_making": "operational_efficiency",
+      "invited_booths": [
+        {
+          "id": 3,
+          "name": "Booth 3: The Compliance, Reporting & Insights"
+        },
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        }
+      ],
+      "message": "Based on your business profile and selected interests, we recommend visiting the following booths:",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+      "raw": {
+        "answers": {
+          "reason": [
+            "discuss_efficiency_gains"
+          ],
+          "efficiency_areas": [
+            "quoting",
+            "contracts"
+          ],
+          "role": "business_owner",
+          "business_growth": "5_10_years",
+          "workforce_size": "2_5",
+          "mobile_adoption": "yes",
+          "efficiency_measurement": [
+            "job_completion_times"
+          ],
+          "operational_focus": "winning_work",
+          "invoicing_integration": "yes",
+          "decision_making": "operational_efficiency"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 3,
+              "name": "Booth 3: The Compliance, Reporting & Insights"
+            },
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            }
+          ],
+          "primaryBooth": 3,
+          "message": "Based on your business profile and selected interests, we recommend visiting the following booths:",
+          "meta": {
+            "efficiencyAreas": [
+              "quoting",
+              "contracts"
+            ],
+            "businessOwnerProfile": {
+              "businessGrowth": "5_10_years",
+              "workforceSize": "2_5",
+              "mobileAdoption": "yes",
+              "efficiencyMeasurement": [
+                "job_completion_times"
+              ],
+              "operationalFocus": "winning_work",
+              "invoicingIntegration": "yes",
+              "decisionMaking": "operational_efficiency"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "id": "mfmdoyz9tlr6frl3vm",
+      "timestamp": "2025-09-16T09:56:41.109Z",
+      "role": "ops",
+      "reasons": [
+        "streamline_workflows"
+      ],
+      "issue_area": "",
+      "issue_details": "",
+      "csm_topics": [],
+      "workflows_areas": [
+        "quotes",
+        "ppm",
+        "scheduling",
+        "compliance",
+        "lone_worker"
+      ],
+      "business_growth": "",
+      "workforce_size": "",
+      "mobile_adoption": "",
+      "mobile_management_details": "",
+      "efficiency_measurement": [],
+      "growth_ambition": "",
+      "operational_focus": "",
+      "invoicing_integration": "",
+      "accounts_package_name": "",
+      "decision_making": "",
+      "invited_booths": [
+        {
+          "id": 3,
+          "name": "Booth 3: The Compliance, Reporting & Insights"
+        },
+        {
+          "id": 1,
+          "name": "Booth 1: The Work Winning & Customer Management"
+        },
+        {
+          "id": 2,
+          "name": "Booth 2: The Field Operations & Scheduling"
+        },
+        {
+          "id": 4,
+          "name": "Booth 4: The Safety & Risk Management"
+        }
+      ],
+      "message": "Based on your operations profile and selected interests, we recommend visiting the following booths:",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
+      "raw": {
+        "answers": {
+          "reason": [
+            "streamline_workflows"
+          ],
+          "workflows_areas": [
+            "quotes",
+            "ppm",
+            "scheduling",
+            "compliance",
+            "lone_worker"
+          ],
+          "scheduling_focus_areas": [
+            "mobile_usage"
+          ],
+          "quoting_focus_areas": [
+            "standardising_templates"
+          ],
+          "compliance_focus_areas": [
+            "safety_certificates"
+          ],
+          "role": "ops",
+          "ops_jobs_tool": "joblogic",
+          "ops_bottleneck": "reporting_visibility",
+          "ops_scheduling": "automated_system",
+          "ops_kpis": "somewhat_confident",
+          "biz_age": "5_10_years",
+          "ops_engineer_count": "6_10",
+          "ops_mobile_all": "yes",
+          "ops_focus": "safety_risk"
+        },
+        "result": {
+          "booths": [
+            {
+              "id": 3,
+              "name": "Booth 3: The Compliance, Reporting & Insights"
+            },
+            {
+              "id": 1,
+              "name": "Booth 1: The Work Winning & Customer Management"
+            },
+            {
+              "id": 2,
+              "name": "Booth 2: The Field Operations & Scheduling"
+            },
+            {
+              "id": 4,
+              "name": "Booth 4: The Safety & Risk Management"
+            }
+          ],
+          "primaryBooth": 3,
+          "message": "Based on your operations profile and selected interests, we recommend visiting the following booths:",
+          "meta": {
+            "workflowsAreas": [
+              "quotes",
+              "ppm",
+              "scheduling",
+              "compliance",
+              "lone_worker"
+            ],
+            "operationsManagerProfile": {
+              "jobsTrackingTool": "joblogic",
+              "bottleneck": "reporting_visibility",
+              "schedulingMethod": "automated_system",
+              "kpiConfidence": "somewhat_confident",
+              "businessAge": "5_10_years",
+              "engineerCount": "6_10",
+              "mobileAdoption": "yes",
+              "improvementFocus": "safety_risk"
+            }
+          }
+        },
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0"
+      }
+    }
+  ]
+}

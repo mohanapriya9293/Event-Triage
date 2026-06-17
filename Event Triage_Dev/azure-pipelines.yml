@@ -1,0 +1,217 @@
+trigger:
+  branches:
+    include:
+      - master
+      - Dev/JLI-8213
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+- name: nodeVersion
+  value: 20.x
+- group: Frontend-Internal-customer-Event-Config
+- group: Backend-Internal-customer-Event-Config
+
+stages:
+# Frontend Build and Deploy
+- stage: BuildDeployFrontend
+  displayName: 'Build and Deploy Frontend'
+  condition: or(contains(variables['Build.SourceVersionMessage'], 'frontend'), contains(variables['Build.SourceVersionMessage'], 'all'), eq(variables['Build.Reason'], 'Manual'))
+  jobs:
+  - job: BuildFrontend
+    displayName: 'Build React Frontend'
+    steps:
+    - task: NodeTool@0
+      inputs:
+        versionSpec: $(nodeVersion)
+      displayName: 'Install Node.js'
+
+    - script: |
+        cd frontend
+        npm ci
+      displayName: 'Install frontend dependencies'
+
+    - script: |
+        cd frontend
+        echo "VITE_API_BASE=$(VITE_API_BASE)" > .env.production
+        echo "VITE_DEBUG_TRIAGE=0" >> .env.production
+        npm run build
+        cp staticwebapp.config.json dist/staticwebapp.config.json
+      displayName: 'Build React app'
+      env:
+        VITE_API_BASE: $(VITE_API_BASE)
+
+    - task: PublishBuildArtifacts@1
+      inputs:
+        PathtoPublish: 'frontend/dist'
+        ArtifactName: 'frontend-build'
+        publishLocation: 'Container'
+      displayName: 'Publish frontend artifacts'
+
+  - deployment: DeployFrontend
+    displayName: 'Deploy Frontend to Azure Static Web App'
+    dependsOn: BuildFrontend
+    environment: 'frontend-customer-event-app-production'
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/Dev/JLI-8213'))
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - checkout: self
+            displayName: 'Checkout source code'
+
+          - task: DownloadBuildArtifacts@0
+            inputs:
+              buildType: 'current'
+              downloadType: 'single'
+              artifactName: 'frontend-build'
+              downloadPath: '$(System.ArtifactsDirectory)'
+            displayName: 'Download build artifacts'
+
+          - script: |
+              echo "Source directory structure:"
+              ls -la $(Build.SourcesDirectory)
+              echo "Frontend directory:"
+              ls -la $(Build.SourcesDirectory)/frontend || echo "Frontend directory not found"
+              echo "Artifacts directory:"
+              ls -la $(System.ArtifactsDirectory)/frontend-build || echo "Build artifacts not found"
+            displayName: 'Debug directory structure'
+
+          - script: |
+              # Copy built files to a location Azure Static Web Apps can find
+              mkdir -p $(Build.SourcesDirectory)/dist
+              cp -r $(System.ArtifactsDirectory)/frontend-build/* $(Build.SourcesDirectory)/dist/
+              echo "Contents of dist directory:"
+              ls -la $(Build.SourcesDirectory)/dist
+            displayName: 'Prepare files for deployment'
+
+          - task: AzureStaticWebApp@0
+            inputs:
+              app_location: 'dist'
+              api_location: ''
+              output_location: ''
+              azure_static_web_apps_api_token: '$(AZURE_STATIC_WEB_APPS_API_TOKEN)'
+              skip_app_build: true
+            displayName: 'Deploy to Azure Static Web App'
+
+# Backend Build and Deploy
+- stage: BuildDeployBackend
+  displayName: 'Build and Deploy Backend'
+  condition: or(contains(variables['Build.SourceVersionMessage'], 'backend'), contains(variables['Build.SourceVersionMessage'], 'all'), eq(variables['Build.Reason'], 'Manual'))
+  jobs:
+  - job: BuildBackend
+    displayName: 'Build Node.js Backend'
+    steps:
+    - task: NodeTool@0
+      inputs:
+        versionSpec: $(nodeVersion)
+      displayName: 'Install Node.js'
+
+    - script: |
+        cd backend
+        npm ci --production
+      displayName: 'Install backend dependencies'
+
+    - task: ArchiveFiles@2
+      inputs:
+        rootFolderOrFile: 'backend'
+        includeRootFolder: false
+        archiveType: 'zip'
+        archiveFile: '$(Build.ArtifactStagingDirectory)/backend.zip'
+        replaceExistingArchive: true
+      displayName: 'Archive backend files'
+
+    - task: PublishBuildArtifacts@1
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)/backend.zip'
+        ArtifactName: 'backend-build'
+        publishLocation: 'Container'
+      displayName: 'Publish backend artifacts'
+
+  - deployment: DeployBackend
+    displayName: 'Deploy Backend to Azure Web App'
+    dependsOn: BuildBackend
+    environment: 'backend-customer-event-app-production'
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/Dev/JLI-8213'))
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - task: DownloadBuildArtifacts@0
+            inputs:
+              buildType: 'current'
+              downloadType: 'single'
+              artifactName: 'backend-build'
+              downloadPath: '$(System.ArtifactsDirectory)'
+            displayName: 'Download backend artifacts'
+
+          - script: |
+              echo "Backend artifacts directory:"
+              ls -la $(System.ArtifactsDirectory)/backend-build
+            displayName: 'Debug backend artifacts'
+
+          - task: AzureWebApp@1
+            inputs:
+              azureSubscription: '$(AZURE_SUBSCRIPTION)'
+              appType: 'webAppLinux'
+              appName: '$(BACKEND_APP_NAME)'
+              package: '$(System.ArtifactsDirectory)/backend-build/backend.zip'
+              runtimeStack: 'NODE|20-lts'
+              startupCommand: 'npm start'
+            displayName: 'Deploy to Azure Web App'
+
+          - task: AzureAppServiceSettings@1
+            inputs:
+              azureSubscription: '$(AZURE_SUBSCRIPTION)'
+              appName: '$(BACKEND_APP_NAME)'
+              resourceGroupName: '$(RESOURCE_GROUP_NAME)'
+              appSettings: |
+                [
+                  {
+                    "name": "MONGODB_URI",
+                    "value": "$(MONGODB_URI)",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "JWT_SECRET",
+                    "value": "$(JWT_SECRET)",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "ADMIN_PASSWORD",
+                    "value": "$(ADMIN_PASSWORD)",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "NODE_ENV",
+                    "value": "production",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "PORT",
+                    "value": "8080",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "FRONTEND_URL",
+                    "value": "$(FRONTEND_URL)",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "MONGODB_DB_NAME",
+                    "value": "eventtriageprod",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "MONGODB_SUBMISSIONS_COLLECTION",
+                    "value": "submissions",
+                    "slotSetting": false
+                  },
+                  {
+                    "name": "MONGODB_STAFFS_COLLECTION",
+                    "value": "staffs",
+                    "slotSetting": false
+                  }
+                ]
+            displayName: 'Configure App Settings'
